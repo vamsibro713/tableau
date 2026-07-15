@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmartBridge Analytics Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f7fb;
+color:#222;
+}
+
+/* Navbar */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#0f172a;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:999;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#4cc9f0;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#4cc9f0;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 10%;
+background:linear-gradient(135deg,#2563eb,#4cc9f0);
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:750px;
+margin:auto;
+line-height:1.7;
+}
+
+.btn{
+display:inline-block;
+margin-top:35px;
+padding:15px 35px;
+background:white;
+color:#2563eb;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+/* Sections */
+
+section{
+padding:90px 8%;
+}
+
+.title{
+font-size:38px;
+text-align:center;
+margin-bottom:50px;
+color:#0f172a;
+}
+
+/* Cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#2563eb;
+}
+
+/* Dashboard */
+
+.dashboard{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+/* About */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about p{
+line-height:1.8;
+}
+
+/* Contact */
+
+.contact{
+text-align:center;
+background:#0f172a;
+color:white;
+padding:70px 20px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#08111f;
+color:#aaa;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:40px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">SmartBridge</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#dashboard">Dashboard</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Business Intelligence Dashboard</h1>
+
+<p>
+Explore interactive analytics and gain insights through our Tableau-powered dashboard.
+Visualize trends, compare metrics, and make data-driven decisions with ease.
+</p>
+
+<a href="#dashboard" class="btn">
+View Dashboard
+</a>
+
+</div>
+
+</section>
+
+<!-- Features -->
+
+<section id="features">
+
+<h2 class="title">Key Features</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📊 Interactive Charts</h3>
+<p>Explore visual analytics with filters and interactive visualizations.</p>
+</div>
+
+<div class="card">
+<h3>📈 Live Insights</h3>
+<p>Monitor KPIs and trends from your Tableau dashboard in one place.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Fast Performance</h3>
+<p>Responsive interface optimized for desktop, tablet, and mobile devices.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Dashboard -->
+
+<section id="dashboard">
+
+<h2 class="title">Analytics Dashboard</h2>
+
+<div class="dashboard">
+
+<div class='tableauPlaceholder' id='viz1783955845797' style='position: relative'>
+
+<noscript>
+<a href='#'>
+<img alt='Dashboard'
+src='https://public.tableau.com/static/images/Sm/Smartbridgeproject/Dashboard1/1_rss.png'
+style='border:none'/>
+</a>
+</noscript>
+
+<object class='tableauViz' style='display:none;'>
+
+<param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F'/>
+
+<param name='embed_code_version' value='3'/>
+
+<param name='site_root' value=''/>
+
+<param name='name' value='Smartbridgeproject/Dashboard1'/>
+
+<param name='tabs' value='no'/>
+
+<param name='toolbar' value='yes'/>
+
+</object>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2 class="title">About This Project</h2>
+
+<div class="about">
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000" alt="Analytics">
+
+</div>
+
+<div>
+
+<p>
+
+This dashboard demonstrates how business intelligence can transform raw data into meaningful insights. Built with Tableau Public and integrated into a responsive web interface, it enables users to explore key metrics through interactive visualizations.
+
+</p>
+
+<br>
+
+<p>
+
+The website is designed with a modern user experience, responsive layouts, and a clean interface suitable for portfolios, academic projects, and business presentations.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section class="contact" id="contact">
+
+<h2>Contact</h2>
+
+<br>
+
+<p>Email: your@email.com</p>
+
+<p>Phone: +91 XXXXX XXXXX</p>
+
+</section>
+
+<footer>
+
+© 2026 SmartBridge Dashboard. All Rights Reserved.
+
+</footer>
+
+<script>
+
+var divElement=document.getElementById('viz1783955845797');
+
+var vizElement=divElement.getElementsByTagName('object')[0];
+
+vizElement.style.width='100%';
+
+vizElement.style.height='850px';
+
+var scriptElement=document.createElement('script');
+
+scriptElement.src='https://public.tableau.com/javascripts/api/viz_v1.js';
+
+vizElement.parentNode.insertBefore(scriptElement,vizElement);
+
+</script>
+
+</body>
+</html>
